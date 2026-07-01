@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio showcasing projects, skills, and experience.">
+  <title>Portfolio | Creative Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#home" class="nav__logo">
+        <span class="nav__logo-bracket">&lt;</span>Dev<span class="nav__logo-bracket">/&gt;</span>
+      </a>
+
+      <ul class="nav__menu" id="nav-menu">
+        <li><a href="#home" class="nav__link active">Home</a></li>
+        <li><a href="#about" class="nav__link">About</a></li>
+        <li><a href="#skills" class="nav__link">Skills</a></li>
+        <li><a href="#projects" class="nav__link">Projects</a></li>
+        <li><a href="#contact" class="nav__link">Contact</a></li>
+      </ul>
+
+      <div class="nav__actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+          <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button class="nav__toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero section" id="home">
+      <div class="container hero__container">
+        <div class="hero__content reveal">
+          <p class="hero__greeting">Hello, I'm</p>
+          <h1 class="hero__title">
+            <span class="hero__name">Alex Morgan</span>
+          </h1>
+          <h2 class="hero__subtitle">
+            <span class="typed-text" id="typed-text"></span>
+            <span class="typed-cursor">|</span>
+          </h2>
+          <p class="hero__description">
+            I craft beautiful, performant web experiences with clean code and thoughtful design.
+            Passionate about turning ideas into interactive digital products.
+          </p>
+          <div class="hero__buttons">
+            <a href="#projects" class="btn btn--primary">View My Work</a>
+            <a href="#contact" class="btn btn--outline">Get In Touch</a>
+          </div>
+          <div class="hero__social">
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+            </a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+            </a>
+            <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter">
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="hero__visual reveal reveal--delay">
+          <div class="hero__avatar">
+            <div class="hero__avatar-inner">
+              <span class="hero__avatar-initials">AM</span>
+            </div>
+            <div class="hero__orbit hero__orbit--1"></div>
+            <div class="hero__orbit hero__orbit--2"></div>
+            <div class="hero__orbit hero__orbit--3"></div>
+          </div>
+        </div>
+      </div>
+      <a href="#about" class="hero__scroll" aria-label="Scroll down">
+        <span>Scroll</span>
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+      </a>
+    </section>
+
+    <!-- About -->
+    <section class="about section" id="about">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__tag">About Me</span>
+          <h2 class="section__title">Who I Am</h2>
+        </div>
+        <div class="about__grid">
+          <div class="about__text reveal">
+            <p>
+              I'm a full-stack developer with a passion for building elegant solutions to complex problems.
+              With over 5 years of experience, I've worked on everything from startup MVPs to enterprise-scale applications.
+            </p>
+            <p>
+              When I'm not coding, you'll find me exploring new technologies, contributing to open-source projects,
+              or sharing knowledge with the developer community.
+            </p>
+            <div class="about__stats">
+              <div class="about__stat">
+                <span class="about__stat-number" data-count="50">0</span>+
+                <span class="about__stat-label">Projects Completed</span>
+              </div>
+              <div class="about__stat">
+                <span class="about__stat-number" data-count="5">0</span>+
+                <span class="about__stat-label">Years Experience</span>
+              </div>
+              <div class="about__stat">
+                <span class="about__stat-number" data-count="30">0</span>+
+                <span class="about__stat-label">Happy Clients</span>
+              </div>
+            </div>
+          </div>
+          <div class="about__cards reveal reveal--delay">
+            <div class="about__card">
+              <div class="about__card-icon">🎯</div>
+              <h3>Problem Solver</h3>
+              <p>I break down complex challenges into clean, maintainable solutions.</p>
+            </div>
+            <div class="about__card">
+              <div class="about__card-icon">⚡</div>
+              <h3>Performance Focused</h3>
+              <p>Every line of code is written with speed and efficiency in mind.</p>
+            </div>
+            <div class="about__card">
+              <div class="about__card-icon">🎨</div>
+              <h3>Design Minded</h3>
+              <p>I believe great UX is just as important as solid engineering.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="skills section" id="skills">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__tag">Expertise</span>
+          <h2 class="section__title">Skills & Technologies</h2>
+        </div>
+        <div class="skills__grid">
+          <div class="skills__category reveal">
+            <h3 class="skills__category-title">Frontend</h3>
+            <div class="skills__list">
+              <div class="skill" data-level="95">
+                <div class="skill__header">
+                  <span class="skill__name">HTML / CSS</span>
+                  <span class="skill__percent">95%</span>
+                </div>
+                <div class="skill__bar"><div class="skill__fill"></div></div>
+              </div>
+              <div class="skill" data-level="90">
+                <div class="skill__header">
+                  <span class="skill__name">JavaScript</span>
+                  <span class="skill__percent">90%</span>
+                </div>
+                <div class="skill__bar"><div class="skill__fill"></div></div>
+              </div>
+              <div class="skill" data-level="85">
+                <div class="skill__header">
+                  <span class="skill__name">React</span>
+                  <span class="skill__percent">85%</span>
+                </div>
+                <div class="skill__bar"><div class="skill__fill"></div></div>
+              </div>
+              <div class="skill" data-level="80">
+                <div class="skill__header">
+                  <span class="skill__name">TypeScript</span>
+                  <span class="skill__percent">80%</span>
+                </div>
+                <div class="skill__bar"><div class="skill__fill"></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="skills__category reveal reveal--delay">
+            <h3 class="skills__category-title">Backend & Tools</h3>
+            <div class="skills__list">
+              <div class="skill" data-level="85">
+                <div class="skill__header">
+                  <span class="skill__name">Node.js</span>
+                  <span class="skill__percent">85%</span>
+                </div>
+                <div class="skill__bar"><div class="skill__fill"></div></div>
+              </div>
+              <div class="skill" data-level="80">
+                <div class="skill__header">
+                  <span class="skill__name">Python</span>
+                  <span class="skill__percent">80%</span>
+                </div>
+                <div class="skill__bar"><div class="skill__fill"></div></div>
+              </div>
+              <div class="skill" data-level="75">
+                <div class="skill__header">
+                  <span class="skill__name">PostgreSQL</span>
+                  <span class="skill__percent">75%</span>
+                </div>
+                <div class="skill__bar"><div class="skill__fill"></div></div>
+              </div>
+              <div class="skill" data-level="90">
+                <div class="skill__header">
+                  <span class="skill__name">Git / DevOps</span>
+                  <span class="skill__percent">90%</span>
+                </div>
+                <div class="skill__bar"><div class="skill__fill"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="skills__tags reveal">
+          <span class="skills__tag">Figma</span>
+          <span class="skills__tag">Docker</span>
+          <span class="skills__tag">AWS</span>
+          <span class="skills__tag">GraphQL</span>
+          <span class="skills__tag">Next.js</span>
+          <span class="skills__tag">Tailwind CSS</span>
+          <span class="skills__tag">MongoDB</span>
+          <span class="skills__tag">REST APIs</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="projects section" id="projects">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__tag">Portfolio</span>
+          <h2 class="section__title">Featured Projects</h2>
+        </div>
+        <div class="projects__filter reveal">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="web">Web Apps</button>
+          <button class="filter-btn" data-filter="mobile">Mobile</button>
+          <button class="filter-btn" data-filter="design">Design</button>
+        </div>
+        <div class="projects__grid">
+          <article class="project-card reveal" data-category="web">
+            <div class="project-card__image">
+              <div class="project-card__placeholder" style="--accent: #6366f1;">
+                <span>E-Commerce</span>
+              </div>
+              <div class="project-card__overlay">
+                <a href="#" class="project-card__link" aria-label="View project">View Project</a>
+                <a href="#" class="project-card__link" aria-label="View source code">Source Code</a>
+              </div>
+            </div>
+            <div class="project-card__content">
+              <h3 class="project-card__title">ShopFlow</h3>
+              <p class="project-card__description">A modern e-commerce platform with real-time inventory, payment processing, and admin dashboard.</p>
+              <div class="project-card__tags">
+                <span>React</span>
+                <span>Node.js</span>
+                <span>Stripe</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal reveal--delay" data-category="web">
+            <div class="project-card__image">
+              <div class="project-card__placeholder" style="--accent: #10b981;">
+                <span>Dashboard</span>
+              </div>
+              <div class="project-card__overlay">
+                <a href="#" class="project-card__link" aria-label="View project">View Project</a>
+                <a href="#" class="project-card__link" aria-label="View source code">Source Code</a>
+              </div>
+            </div>
+            <div class="project-card__content">
+              <h3 class="project-card__title">Analytics Hub</h3>
+              <p class="project-card__description">Real-time data visualization dashboard with customizable widgets and team collaboration features.</p>
+              <div class="project-card__tags">
+                <span>Vue.js</span>
+                <span>D3.js</span>
+                <span>Firebase</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="mobile">
+            <div class="project-card__image">
+              <div class="project-card__placeholder" style="--accent: #f59e0b;">
+                <span>Fitness</span>
+              </div>
+              <div class="project-card__overlay">
+                <a href="#" class="project-card__link" aria-label="View project">View Project</a>
+                <a href="#" class="project-card__link" aria-label="View source code">Source Code</a>
+              </div>
+            </div>
+            <div class="project-card__content">
+              <h3 class="project-card__title">FitTrack</h3>
+              <p class="project-card__description">Cross-platform fitness tracking app with workout plans, progress charts, and social features.</p>
+              <div class="project-card__tags">
+                <span>React Native</span>
+                <span>GraphQL</span>
+                <span>AWS</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal reveal--delay" data-category="design">
+            <div class="project-card__image">
+              <div class="project-card__placeholder" style="--accent: #ec4899;">
+                <span>Design System</span>
+              </div>
+              <div class="project-card__overlay">
+                <a href="#" class="project-card__link" aria-label="View project">View Project</a>
+                <a href="#" class="project-card__link" aria-label="View source code">Source Code</a>
+              </div>
+            </div>
+            <div class="project-card__content">
+              <h3 class="project-card__title">UI Kit Pro</h3>
+              <p class="project-card__description">Comprehensive design system with 100+ components, dark mode support, and accessibility built-in.</p>
+              <div class="project-card__tags">
+                <span>Figma</span>
+                <span>Storybook</span>
+                <span>CSS</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="web">
+            <div class="project-card__image">
+              <div class="project-card__placeholder" style="--accent: #8b5cf6;">
+                <span>Chat App</span>
+              </div>
+              <div class="project-card__overlay">
+                <a href="#" class="project-card__link" aria-label="View project">View Project</a>
+                <a href="#" class="project-card__link" aria-label="View source code">Source Code</a>
+              </div>
+            </div>
+            <div class="project-card__content">
+              <h3 class="project-card__title">ChatWave</h3>
+              <p class="project-card__description">Real-time messaging application with end-to-end encryption, file sharing, and video calls.</p>
+              <div class="project-card__tags">
+                <span>Socket.io</span>
+                <span>WebRTC</span>
+                <span>MongoDB</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal reveal--delay" data-category="mobile">
+            <div class="project-card__image">
+              <div class="project-card__placeholder" style="--accent: #06b6d4;">
+                <span>Weather</span>
+              </div>
+              <div class="project-card__overlay">
+                <a href="#" class="project-card__link" aria-label="View project">View Project</a>
+                <a href="#" class="project-card__link" aria-label="View source code">Source Code</a>
+              </div>
+            </div>
+            <div class="project-card__content">
+              <h3 class="project-card__title">SkyCast</h3>
+              <p class="project-card__description">Beautiful weather app with hyperlocal forecasts, animated backgrounds, and widget support.</p>
+              <div class="project-card__tags">
+                <span>Swift</span>
+                <span>SwiftUI</span>
+                <span>Core Data</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact section" id="contact">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__tag">Contact</span>
+          <h2 class="section__title">Let's Work Together</h2>
+        </div>
+        <div class="contact__grid">
+          <div class="contact__info reveal">
+            <p class="contact__text">
+              Have a project in mind or want to discuss opportunities?
+              I'd love to hear from you. Send me a message and I'll respond as soon as possible.
+            </p>
+            <div class="contact__details">
+              <div class="contact__detail">
+                <div class="contact__detail-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                </div>
+                <div>
+                  <span class="contact__detail-label">Email</span>
+                  <a href="mailto:hello@alexmorgan.dev">hello@alexmorgan.dev</a>
+                </div>
+              </div>
+              <div class="contact__detail">
+                <div class="contact__detail-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                </div>
+                <div>
+                  <span class="contact__detail-label">Location</span>
+                  <span>San Francisco, CA</span>
+                </div>
+              </div>
+              <div class="contact__detail">
+                <div class="contact__detail-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                </div>
+                <div>
+                  <span class="contact__detail-label">Phone</span>
+                  <a href="tel:+14155551234">+1 (415) 555-1234</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <form class="contact__form reveal reveal--delay" id="contact-form">
+            <div class="form__group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" required>
+            </div>
+            <div class="form__group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="your@email.com" required>
+            </div>
+            <div class="form__group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="Project inquiry" required>
+            </div>
+            <div class="form__group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full">
+              <span class="btn__text">Send Message</span>
+              <span class="btn__loading" hidden>Sending...</span>
+            </button>
+            <p class="form__success" id="form-success" hidden>Thank you! Your message has been sent successfully.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__container">
+      <p class="footer__copy">&copy; 2026 Alex Morgan. Built with HTML, CSS & JavaScript.</p>
+      <a href="#home" class="footer__top" aria-label="Back to top">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
+      </a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
